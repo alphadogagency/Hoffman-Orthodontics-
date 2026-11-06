@@ -1,11 +1,13 @@
 ---
 import OfficeHours from './OfficeHours.astro';
 import SocialLinks from './SocialLinks.astro';
+import ContactIcon from './ContactIcon.astro';
+import { practice } from '../data/practice';
 ---
 <footer class="site-footer">
   <div class="container footer-top">
     <a class="brand" href="/" aria-label="Hoffman Family Orthodontics home"><img src="/assets/hoffman-logo.svg" width="203" height="55" alt="Hoffman Family Orthodontics" loading="lazy"></a>
-    <div><p>Expert care. A personal touch.<br>5159 Wheelis Drive · Memphis, TN 38117<br><a href="tel:+19016250202">901.625.0202</a></p><OfficeHours compact /></div>
+    <div><p class="footer-tagline">Expert care. A personal touch.</p><address class="footer-contact"><a href={practice.mapUrl} target="_blank" rel="noopener noreferrer"><ContactIcon kind="location" /><span>5159 Wheelis Drive · Memphis, TN 38117</span></a><a href="tel:+19016250202"><ContactIcon kind="phone" /><span>901.625.0202</span></a></address><OfficeHours compact /></div>
     <SocialLinks />
   </div>
   <nav class="container footer-nav" aria-label="Footer navigation"><a href="/">Home</a><a href="/about/">About</a><a href="/new-patients/">New Patients</a><a href="/treatments/">Treatment</a><a href="/cost-and-financing/">Cost &amp; Financing</a><a href="/areas/">Our Community</a><a href="/faq/">FAQs</a><a href="/contact/">Contact</a></nav>
@@ -15,6 +17,10 @@ import SocialLinks from './SocialLinks.astro';
   </div>
 </footer>
 <style>
+  .footer-tagline { margin-bottom: 4px; }
+  .footer-contact { display: grid; gap: 7px; font-style: normal; }
+  .footer-contact a { display: flex; align-items: flex-start; gap: 10px; }
+  .footer-contact a:hover span { text-decoration: underline; text-underline-offset: 3px; }
   .footer-credit { margin: 0; }
   .footer-credit a { display: inline-block; text-decoration: underline; text-underline-offset: 3px; }
 </style>

@@ -1,0 +1,24 @@
+<div class="container doctor-affiliations" aria-labelledby="affiliations-title">
+  <h3 id="affiliations-title">Dr. Rachel’s Professional Affiliations</h3>
+  <ul>
+    <li><a href="https://www.americanboardortho.com/" target="_blank" rel="noopener noreferrer"><img class="abo-seal" src="/assets/affiliations/abo-seal.jpg" alt="American Board of Orthodontics — Board Certified" width="480" height="389" loading="lazy"></a></li>
+    <li><a href="https://aaoinfo.org/" target="_blank" rel="noopener noreferrer"><img src="/assets/affiliations/aao-member-logo.png" alt="Member of the American Association of Orthodontists" width="500" height="183" loading="lazy"></a></li>
+    <li><a href="https://ssortho.org/" target="_blank" rel="noopener noreferrer"><img src="/assets/affiliations/sao-logo.png" alt="Southern Association of Orthodontists" width="672" height="240" loading="lazy"></a></li>
+  </ul>
+</div>
+<style>
+  .doctor-affiliations { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .doctor-affiliations h3 { font-family: var(--sans); font-size: .875rem; font-weight: 500; color: var(--muted); text-align: center; margin-bottom: 28px; }
+  .doctor-affiliations ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 32px; max-width: 900px; margin: 0 auto; padding: 0; list-style: none; }
+  .doctor-affiliations a { display: flex; align-items: center; justify-content: center; min-height: 150px; padding: 12px; border-radius: 4px; }
+  .doctor-affiliations a:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 4px; }
+  .doctor-affiliations img { width: 100%; max-width: 240px; height: auto; }
+  .doctor-affiliations .abo-seal { max-width: 180px; }
+  @media (max-width: 600px) {
+    .doctor-affiliations { margin-top: 38px; }
+    .doctor-affiliations ul { grid-template-columns: 1fr; gap: 20px; }
+    .doctor-affiliations a { min-height: 0; padding: 12px; }
+    .doctor-affiliations img { max-width: 220px; }
+    .doctor-affiliations .abo-seal { max-width: 180px; }
+  }
+</style>

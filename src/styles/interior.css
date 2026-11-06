@@ -20,7 +20,7 @@
 .about-intro-copy > p:not(.eyebrow):not(.intro-lead) { max-width: 480px; color: var(--muted); margin-bottom: 26px; }
 .about-intro-copy .intro-lead { max-width: 470px; margin-block: 28px 22px; }
 .about-hero-portrait { margin: 0; }
-.about-hero-portrait > img { width: 100%; height: 505px; object-fit: cover; object-position: center 30%; border-radius: 8px 8px 90px 8px; }
+.about-hero-portrait > img { width: 100%; height: 505px; object-fit: cover; object-position: center top; border-radius: 8px 8px 90px 8px; }
 .about-hero-portrait figcaption { padding-top: 19px; font-size: .875rem; font-weight: 500; }
 .about-hero-portrait figcaption span { color: var(--muted); font-weight: 400; }
 .education-list { padding: 0; margin: 0; list-style: none; }
